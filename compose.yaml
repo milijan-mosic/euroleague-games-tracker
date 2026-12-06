@@ -1,0 +1,73 @@
+services:
+  caddy:
+    container_name: basketball-server
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./server/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - api
+    networks:
+      - basketball
+
+  mongo:
+    container_name: basketball-database
+    image: mongo:8
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD}
+    volumes:
+      - ./database:/data/db
+      - ./backend/db/seed.mongosh.js:/docker-entrypoint-initdb.d/seed.js:ro
+    ports:
+      - "127.0.0.1:27017:27017"
+    healthcheck:
+      test:
+        ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    networks:
+      - basketball
+
+  api:
+    container_name: basketball-api
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      PORT: 3000
+      DB_NAME: euroleague
+      MONGO_URI: mongodb://${MONGO_ROOT_USER}:${MONGO_ROOT_PASSWORD}@mongo:27017/?authSource=admin
+      LOG_QUERIES: ${LOG_QUERIES:-}
+    depends_on:
+      mongo:
+        condition: service_healthy
+    develop:
+      watch:
+        - action: sync+restart
+          path: ./backend
+          target: /app
+          ignore:
+            - node_modules/
+        - action: rebuild
+          path: ./backend/package.json
+    networks:
+      - basketball
+
+volumes:
+  database:
+  caddy-data:
+  caddy-config:
+
+networks:
+  basketball:

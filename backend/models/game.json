@@ -1,0 +1,12 @@
+{
+  "seasonID": "",
+  "roundNumber": 1,
+  "date": "",
+  "phase": 4,
+  "homeTeamID": "",
+  "awayTeamID": "",
+  "score": {
+    "home": 77,
+    "away": 66
+  }
+}

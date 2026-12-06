@@ -1,0 +1,322 @@
+[
+  {
+    "_id": "EFS",
+    "name": "Anadolu Efes",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "founded": 1976,
+    "titles": 2,
+    "currentSeasonStats": {
+      "wins": 6,
+      "losses": 9,
+      "pointsGiven": 1286,
+      "pointsReceived": 1288
+    },
+    "arenaID": "bgm-istanbul",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "BAR",
+    "name": "FC Barcelona",
+    "city": "Barcelona",
+    "country": "Spain",
+    "founded": 1926,
+    "titles": 2,
+    "currentSeasonStats": {
+      "wins": 8,
+      "losses": 7,
+      "pointsGiven": 1326,
+      "pointsReceived": 1325
+    },
+    "arenaID": "palau-blaugrana",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "BAY",
+    "name": "FC Bayern Munich",
+    "city": "Munich",
+    "country": "Germany",
+    "founded": 1946,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 4,
+      "losses": 11,
+      "pointsGiven": 1325,
+      "pointsReceived": 1419
+    },
+    "arenaID": "sap-garden",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "BJK",
+    "name": "Beşiktaş",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "founded": 1933,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 6,
+      "losses": 9,
+      "pointsGiven": 1290,
+      "pointsReceived": 1342
+    },
+    "arenaID": "bgm-istanbul",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "CZV",
+    "name": "Crvena zvezda",
+    "city": "Belgrade",
+    "country": "Serbia",
+    "founded": 1945,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 8,
+      "losses": 7,
+      "pointsGiven": 1265,
+      "pointsReceived": 1245
+    },
+    "arenaID": "belgrade-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "DUB",
+    "name": "Dubai Basketball",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "founded": 2023,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 10,
+      "losses": 5,
+      "pointsGiven": 1292,
+      "pointsReceived": 1265
+    },
+    "arenaID": "coca-cola-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "MIL",
+    "name": "Olimpia Milano",
+    "city": "Milan",
+    "country": "Italy",
+    "founded": 1936,
+    "titles": 3,
+    "currentSeasonStats": {
+      "wins": 5,
+      "losses": 10,
+      "pointsGiven": 1241,
+      "pointsReceived": 1294
+    },
+    "arenaID": "unipol-forum",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "FEN",
+    "name": "Fenerbahçe",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "founded": 1913,
+    "titles": 2,
+    "currentSeasonStats": {
+      "wins": 10,
+      "losses": 5,
+      "pointsGiven": 1275,
+      "pointsReceived": 1186
+    },
+    "arenaID": "ulker-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "HTA",
+    "name": "Hapoel Tel Aviv",
+    "city": "Tel Aviv",
+    "country": "Israel",
+    "founded": 1935,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 7,
+      "losses": 8,
+      "pointsGiven": 1328,
+      "pointsReceived": 1325
+    },
+    "arenaID": "arena-8888-sofia",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "BKN",
+    "name": "Baskonia",
+    "city": "Vitoria-Gasteiz",
+    "country": "Spain",
+    "founded": 1959,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 3,
+      "losses": 12,
+      "pointsGiven": 1217,
+      "pointsReceived": 1341
+    },
+    "arenaID": "buesa-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "ASV",
+    "name": "LDLC ASVEL",
+    "city": "Villeurbanne",
+    "country": "France",
+    "founded": 1948,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 4,
+      "losses": 11,
+      "pointsGiven": 1308,
+      "pointsReceived": 1439
+    },
+    "arenaID": "ldlc-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "MTA",
+    "name": "Maccabi Tel Aviv",
+    "city": "Tel Aviv",
+    "country": "Israel",
+    "founded": 1932,
+    "titles": 6,
+    "currentSeasonStats": {
+      "wins": 4,
+      "losses": 11,
+      "pointsGiven": 1247,
+      "pointsReceived": 1358
+    },
+    "arenaID": "spyros-kyprianou-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "OLY",
+    "name": "Olympiacos",
+    "city": "Piraeus",
+    "country": "Greece",
+    "founded": 1931,
+    "titles": 4,
+    "currentSeasonStats": {
+      "wins": 12,
+      "losses": 3,
+      "pointsGiven": 1363,
+      "pointsReceived": 1219
+    },
+    "arenaID": "peace-friendship-stadium",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "PAO",
+    "name": "Panathinaikos",
+    "city": "Athens",
+    "country": "Greece",
+    "founded": 1919,
+    "titles": 7,
+    "currentSeasonStats": {
+      "wins": 11,
+      "losses": 4,
+      "pointsGiven": 1286,
+      "pointsReceived": 1174
+    },
+    "arenaID": "telekom-center-athens",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "PRS",
+    "name": "Paris Basketball",
+    "city": "Paris",
+    "country": "France",
+    "founded": 2018,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 9,
+      "losses": 6,
+      "pointsGiven": 1362,
+      "pointsReceived": 1370
+    },
+    "arenaID": "adidas-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "PAR",
+    "name": "Partizan",
+    "city": "Belgrade",
+    "country": "Serbia",
+    "founded": 1945,
+    "titles": 1,
+    "currentSeasonStats": {
+      "wins": 9,
+      "losses": 6,
+      "pointsGiven": 1202,
+      "pointsReceived": 1172
+    },
+    "arenaID": "belgrade-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "RMA",
+    "name": "Real Madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "founded": 1931,
+    "titles": 11,
+    "currentSeasonStats": {
+      "wins": 9,
+      "losses": 6,
+      "pointsGiven": 1435,
+      "pointsReceived": 1336
+    },
+    "arenaID": "movistar-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "VAL",
+    "name": "Valencia Basket",
+    "city": "Valencia",
+    "country": "Spain",
+    "founded": 1986,
+    "titles": 0,
+    "currentSeasonStats": {
+      "wins": 11,
+      "losses": 4,
+      "pointsGiven": 1390,
+      "pointsReceived": 1293
+    },
+    "arenaID": "roig-arena",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "VIR",
+    "name": "Virtus Bologna",
+    "city": "Bologna",
+    "country": "Italy",
+    "founded": 1929,
+    "titles": 2,
+    "currentSeasonStats": {
+      "wins": 6,
+      "losses": 9,
+      "pointsGiven": 1305,
+      "pointsReceived": 1342
+    },
+    "arenaID": "unipol-hall",
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "ZAL",
+    "name": "Žalgiris",
+    "city": "Kaunas",
+    "country": "Lithuania",
+    "founded": 1944,
+    "titles": 1,
+    "currentSeasonStats": {
+      "wins": 8,
+      "losses": 7,
+      "pointsGiven": 1314,
+      "pointsReceived": 1324
+    },
+    "arenaID": "zalgirio-arena",
+    "seasonIDs": ["E2026"]
+  }
+]

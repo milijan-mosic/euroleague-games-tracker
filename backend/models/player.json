@@ -1,0 +1,17 @@
+{
+  "firstName": "",
+  "lastName": "",
+  "position": "",
+  "number": 2,
+  "nationality": "",
+  "teamID": "",
+  "activeSince": 2010,
+  "titles": 0,
+  "currentSeasonStats": {
+    "ppg": 11.1,
+    "rpg": 2.0,
+    "apg": 16.3,
+    "pir": 20
+  },
+  "seasonIDs": []
+}

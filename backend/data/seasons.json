@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "E2026",
+    "name": "2026-27",
+    "isCurrent": true,
+    "startDate": 2026,
+    "finalFour": {
+      "city": "Abu Dhabi",
+      "date": {
+        "$date": "2027-05-28T00:00:00.000Z"
+      }
+    },
+    "teamIDs": [
+      "EFS",
+      "BAR",
+      "BAY",
+      "BJK",
+      "CZV",
+      "DUB",
+      "MIL",
+      "FEN",
+      "HTA",
+      "BKN",
+      "ASV",
+      "MTA",
+      "OLY",
+      "PAO",
+      "PRS",
+      "PAR",
+      "RMA",
+      "VAL",
+      "VIR",
+      "ZAL"
+    ],
+    "leagueID": "EL",
+    "championID": null
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "_id": "EL",
+    "name": "EuroLeague",
+    "founded": 1958,
+    "active": true,
+    "region": "Europe",
+    "teamSize": 20,
+    "currentSeasonID": "E2026"
+  }
+]

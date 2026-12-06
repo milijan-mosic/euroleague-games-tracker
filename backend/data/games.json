@@ -1,0 +1,2102 @@
+[
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ASV",
+    "awayTeamID": "MTA",
+    "score": {
+      "home": 84,
+      "away": 74
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAR",
+    "awayTeamID": "EFS",
+    "score": {
+      "home": 89,
+      "away": 82
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BKN",
+    "awayTeamID": "OLY",
+    "score": {
+      "home": 89,
+      "away": 106
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "CZV",
+    "awayTeamID": "ZAL",
+    "score": {
+      "home": 77,
+      "away": 83
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "DUB",
+    "awayTeamID": "RMA",
+    "score": {
+      "home": 78,
+      "away": 77
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "HTA",
+    "awayTeamID": "BAY",
+    "score": {
+      "home": 84,
+      "away": 86
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAO",
+    "awayTeamID": "PRS",
+    "score": {
+      "home": 91,
+      "away": 72
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BJK",
+    "awayTeamID": "VAL",
+    "score": {
+      "home": 94,
+      "away": 96
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "FEN",
+    "awayTeamID": "VIR",
+    "score": {
+      "home": 78,
+      "away": 68
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 1,
+    "date": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAR",
+    "awayTeamID": "MIL",
+    "score": {
+      "home": 92,
+      "away": 76
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "CZV",
+    "awayTeamID": "HTA",
+    "score": {
+      "home": 80,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "DUB",
+    "awayTeamID": "BAR",
+    "score": {
+      "home": 94,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "EFS",
+    "awayTeamID": "RMA",
+    "score": {
+      "home": 94,
+      "away": 84
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "FEN",
+    "awayTeamID": "BAY",
+    "score": {
+      "home": 100,
+      "away": 76
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MIL",
+    "awayTeamID": "VIR",
+    "score": {
+      "home": 87,
+      "away": 85
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PRS",
+    "awayTeamID": "PAR",
+    "score": {
+      "home": 79,
+      "away": 92
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VAL",
+    "awayTeamID": "BKN",
+    "score": {
+      "home": 111,
+      "away": 88
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ZAL",
+    "awayTeamID": "OLY",
+    "score": {
+      "home": 91,
+      "away": 93
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MTA",
+    "awayTeamID": "BJK",
+    "score": {
+      "home": 93,
+      "away": 109
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 2,
+    "date": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAO",
+    "awayTeamID": "ASV",
+    "score": {
+      "home": 102,
+      "away": 79
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-01T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "CZV",
+    "awayTeamID": "EFS",
+    "score": {
+      "home": 77,
+      "away": 72
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-01T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "HTA",
+    "awayTeamID": "RMA",
+    "score": {
+      "home": 102,
+      "away": 98
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-01T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PRS",
+    "awayTeamID": "ZAL",
+    "score": {
+      "home": 82,
+      "away": 78
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-01T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VIR",
+    "awayTeamID": "OLY",
+    "score": {
+      "home": 96,
+      "away": 94
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-02T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ASV",
+    "awayTeamID": "VAL",
+    "score": {
+      "home": 92,
+      "away": 105
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-02T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAY",
+    "awayTeamID": "PAR",
+    "score": {
+      "home": 84,
+      "away": 86
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-02T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BJK",
+    "awayTeamID": "BAR",
+    "score": {
+      "home": 82,
+      "away": 95
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-02T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BKN",
+    "awayTeamID": "MIL",
+    "score": {
+      "home": 86,
+      "away": 76
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-02T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "FEN",
+    "awayTeamID": "DUB",
+    "score": {
+      "home": 76,
+      "away": 66
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 3,
+    "date": {
+      "$date": "2026-10-02T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAO",
+    "awayTeamID": "MTA",
+    "score": {
+      "home": 90,
+      "away": 67
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-07T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PRS",
+    "awayTeamID": "ASV",
+    "score": {
+      "home": 96,
+      "away": 98
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-08T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAY",
+    "awayTeamID": "VIR",
+    "score": {
+      "home": 87,
+      "away": 94
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-08T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "DUB",
+    "awayTeamID": "CZV",
+    "score": {
+      "home": 58,
+      "away": 77
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-08T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MTA",
+    "awayTeamID": "MIL",
+    "score": {
+      "home": 97,
+      "away": 79
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-08T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAO",
+    "awayTeamID": "FEN",
+    "score": {
+      "home": 92,
+      "away": 74
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-08T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "RMA",
+    "awayTeamID": "PAR",
+    "score": {
+      "home": 86,
+      "away": 76
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-08T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VAL",
+    "awayTeamID": "HTA",
+    "score": {
+      "home": 93,
+      "away": 82
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-09T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAR",
+    "awayTeamID": "ZAL",
+    "score": {
+      "home": 81,
+      "away": 88
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-09T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BKN",
+    "awayTeamID": "BJK",
+    "score": {
+      "home": 84,
+      "away": 92
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 4,
+    "date": {
+      "$date": "2026-10-09T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "OLY",
+    "awayTeamID": "EFS",
+    "score": {
+      "home": 89,
+      "away": 66
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ASV",
+    "awayTeamID": "CZV",
+    "score": {
+      "home": 82,
+      "away": 84
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAR",
+    "awayTeamID": "MTA",
+    "score": {
+      "home": 90,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BKN",
+    "awayTeamID": "DUB",
+    "score": {
+      "home": 79,
+      "away": 93
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "FEN",
+    "awayTeamID": "ZAL",
+    "score": {
+      "home": 99,
+      "away": 80
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MIL",
+    "awayTeamID": "RMA",
+    "score": {
+      "home": 89,
+      "away": 98
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAR",
+    "awayTeamID": "PAO",
+    "score": {
+      "home": 55,
+      "away": 72
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-13T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "VAL",
+    "awayTeamID": "OLY",
+    "score": {
+      "home": 97,
+      "away": 102
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-14T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "EFS",
+    "awayTeamID": "BAY",
+    "score": {
+      "home": 93,
+      "away": 101
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-14T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "HTA",
+    "awayTeamID": "BJK",
+    "score": {
+      "home": 100,
+      "away": 82
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 5,
+    "date": {
+      "$date": "2026-10-14T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PRS",
+    "awayTeamID": "VIR",
+    "score": {
+      "home": 94,
+      "away": 96
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-15T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "FEN",
+    "awayTeamID": "PAR",
+    "score": {
+      "home": 74,
+      "away": 65
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-15T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MIL",
+    "awayTeamID": "DUB",
+    "score": {
+      "home": 97,
+      "away": 101
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-15T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "RMA",
+    "awayTeamID": "ASV",
+    "score": {
+      "home": 111,
+      "away": 92
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-15T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VAL",
+    "awayTeamID": "MTA",
+    "score": {
+      "home": 88,
+      "away": 91
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-16T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "BAR",
+    "awayTeamID": "OLY",
+    "score": {
+      "home": 100,
+      "away": 105
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-16T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BJK",
+    "awayTeamID": "BAY",
+    "score": {
+      "home": 95,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-16T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "CZV",
+    "awayTeamID": "PRS",
+    "score": {
+      "home": 90,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-16T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAO",
+    "awayTeamID": "HTA",
+    "score": {
+      "home": 81,
+      "away": 91
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-16T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VIR",
+    "awayTeamID": "BKN",
+    "score": {
+      "home": 86,
+      "away": 78
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 6,
+    "date": {
+      "$date": "2026-10-16T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ZAL",
+    "awayTeamID": "EFS",
+    "score": {
+      "home": 70,
+      "away": 85
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-21T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "HTA",
+    "awayTeamID": "VIR",
+    "score": {
+      "home": 90,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-22T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAY",
+    "awayTeamID": "DUB",
+    "score": {
+      "home": 91,
+      "away": 107
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-22T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "EFS",
+    "awayTeamID": "BJK",
+    "score": {
+      "home": 89,
+      "away": 80
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-22T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MIL",
+    "awayTeamID": "BAR",
+    "score": {
+      "home": 81,
+      "away": 89
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-22T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MTA",
+    "awayTeamID": "RMA",
+    "score": {
+      "home": 99,
+      "away": 113
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-22T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAO",
+    "awayTeamID": "BKN",
+    "score": {
+      "home": 85,
+      "away": 79
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-22T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "PAR",
+    "awayTeamID": "CZV",
+    "score": {
+      "home": 85,
+      "away": 82
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-23T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "OLY",
+    "awayTeamID": "FEN",
+    "score": {
+      "home": 61,
+      "away": 64
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-23T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PRS",
+    "awayTeamID": "VAL",
+    "score": {
+      "home": 93,
+      "away": 104
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 7,
+    "date": {
+      "$date": "2026-10-23T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ZAL",
+    "awayTeamID": "ASV",
+    "score": {
+      "home": 105,
+      "away": 85
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-27T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAY",
+    "awayTeamID": "BAR",
+    "score": {
+      "home": 84,
+      "away": 88
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-27T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BKN",
+    "awayTeamID": "RMA",
+    "score": {
+      "home": 86,
+      "away": 104
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-27T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "CZV",
+    "awayTeamID": "MTA",
+    "score": {
+      "home": 100,
+      "away": 78
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-27T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "DUB",
+    "awayTeamID": "PRS",
+    "score": {
+      "home": 93,
+      "away": 99
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-27T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAO",
+    "awayTeamID": "MIL",
+    "score": {
+      "home": 80,
+      "away": 75
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-27T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VAL",
+    "awayTeamID": "FEN",
+    "score": {
+      "home": 86,
+      "away": 78
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-28T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ASV",
+    "awayTeamID": "PAR",
+    "score": {
+      "home": 82,
+      "away": 75
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-28T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BJK",
+    "awayTeamID": "OLY",
+    "score": {
+      "home": 73,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-28T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "HTA",
+    "awayTeamID": "EFS",
+    "score": {
+      "home": 118,
+      "away": 88
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 8,
+    "date": {
+      "$date": "2026-10-28T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VIR",
+    "awayTeamID": "ZAL",
+    "score": {
+      "home": 74,
+      "away": 91
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "CZV",
+    "awayTeamID": "BAY",
+    "score": {
+      "home": 103,
+      "away": 73
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MTA",
+    "awayTeamID": "PRS",
+    "score": {
+      "home": 94,
+      "away": 99
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-29T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "RMA",
+    "awayTeamID": "FEN",
+    "score": {
+      "home": 95,
+      "away": 76
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ASV",
+    "awayTeamID": "BKN",
+    "score": {
+      "home": 94,
+      "away": 79
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAR",
+    "awayTeamID": "VAL",
+    "score": {
+      "home": 98,
+      "away": 94
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "DUB",
+    "awayTeamID": "HTA",
+    "score": {
+      "home": 97,
+      "away": 83
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "EFS",
+    "awayTeamID": "PAO",
+    "score": {
+      "home": 83,
+      "away": 68
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "OLY",
+    "awayTeamID": "MIL",
+    "score": {
+      "home": 84,
+      "away": 78
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VIR",
+    "awayTeamID": "BJK",
+    "score": {
+      "home": 101,
+      "away": 103
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 9,
+    "date": {
+      "$date": "2026-10-30T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ZAL",
+    "awayTeamID": "PAR",
+    "score": {
+      "home": 87,
+      "away": 80
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-04T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "RMA",
+    "awayTeamID": "PAO",
+    "score": {
+      "home": 112,
+      "away": 115
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-05T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ASV",
+    "awayTeamID": "BAY",
+    "score": {
+      "home": 95,
+      "away": 99
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-05T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "EFS",
+    "awayTeamID": "PRS",
+    "score": {
+      "home": 90,
+      "away": 95
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-05T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "FEN",
+    "awayTeamID": "BKN",
+    "score": {
+      "home": 84,
+      "away": 65
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-05T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "HTA",
+    "awayTeamID": "BAR",
+    "score": {
+      "home": 90,
+      "away": 93
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-05T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MIL",
+    "awayTeamID": "VAL",
+    "score": {
+      "home": 73,
+      "away": 84
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-06T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BJK",
+    "awayTeamID": "ZAL",
+    "score": {
+      "home": 67,
+      "away": 83
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-06T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "OLY",
+    "awayTeamID": "CZV",
+    "score": {
+      "home": 57,
+      "away": 62
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-06T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAR",
+    "awayTeamID": "MTA",
+    "score": {
+      "home": 88,
+      "away": 67
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 10,
+    "date": {
+      "$date": "2026-11-06T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VIR",
+    "awayTeamID": "DUB",
+    "score": {
+      "home": 75,
+      "away": 93
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-11T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAR",
+    "awayTeamID": "BKN",
+    "score": {
+      "home": 80,
+      "away": 66
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-11T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "PRS",
+    "awayTeamID": "FEN",
+    "score": {
+      "home": 111,
+      "away": 109
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-12T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MIL",
+    "awayTeamID": "ZAL",
+    "score": {
+      "home": 83,
+      "away": 86
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-12T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MTA",
+    "awayTeamID": "HTA",
+    "score": {
+      "home": 80,
+      "away": 73
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-12T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "OLY",
+    "awayTeamID": "DUB",
+    "score": {
+      "home": 101,
+      "away": 72
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-12T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "RMA",
+    "awayTeamID": "CZV",
+    "score": {
+      "home": 105,
+      "away": 84
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-12T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VAL",
+    "awayTeamID": "BAY",
+    "score": {
+      "home": 102,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ASV",
+    "awayTeamID": "BJK",
+    "score": {
+      "home": 91,
+      "away": 95
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "EFS",
+    "awayTeamID": "VIR",
+    "score": {
+      "home": 103,
+      "away": 91
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 11,
+    "date": {
+      "$date": "2026-11-13T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAO",
+    "awayTeamID": "BAR",
+    "score": {
+      "home": 74,
+      "away": 76
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAR",
+    "awayTeamID": "PRS",
+    "score": {
+      "home": 86,
+      "away": 89
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BKN",
+    "awayTeamID": "HTA",
+    "score": {
+      "home": 82,
+      "away": 85
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "DUB",
+    "awayTeamID": "EFS",
+    "score": {
+      "home": 80,
+      "away": 75
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "FEN",
+    "awayTeamID": "ASV",
+    "score": {
+      "home": 115,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MIL",
+    "awayTeamID": "CZV",
+    "score": {
+      "home": 91,
+      "away": 77
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "MTA",
+    "awayTeamID": "OLY",
+    "score": {
+      "home": 95,
+      "away": 97
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PAR",
+    "awayTeamID": "VAL",
+    "score": {
+      "home": 64,
+      "away": 76
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VIR",
+    "awayTeamID": "PAO",
+    "score": {
+      "home": 84,
+      "away": 79
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "ZAL",
+    "awayTeamID": "BAY",
+    "score": {
+      "home": 117,
+      "away": 114
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 12,
+    "date": {
+      "$date": "2026-11-18T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BJK",
+    "awayTeamID": "RMA",
+    "score": {
+      "home": 83,
+      "away": 79
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-19T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAY",
+    "awayTeamID": "BKN",
+    "score": {
+      "home": 100,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-19T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MIL",
+    "awayTeamID": "FEN",
+    "score": {
+      "home": 78,
+      "away": 70
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-19T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "MTA",
+    "awayTeamID": "DUB",
+    "score": {
+      "home": 74,
+      "away": 80
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-19T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "PRS",
+    "awayTeamID": "HTA",
+    "score": {
+      "home": 97,
+      "away": 96
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-19T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VAL",
+    "awayTeamID": "VIR",
+    "score": {
+      "home": 92,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-19T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ZAL",
+    "awayTeamID": "PAO",
+    "score": {
+      "home": 72,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-20T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "BAR",
+    "awayTeamID": "CZV",
+    "score": {
+      "home": 100,
+      "away": 103
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-20T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "EFS",
+    "awayTeamID": "ASV",
+    "score": {
+      "home": 107,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-20T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "OLY",
+    "awayTeamID": "RMA",
+    "score": {
+      "home": 92,
+      "away": 76
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 13,
+    "date": {
+      "$date": "2026-11-20T00:00:00.000Z"
+    },
+    "phase": 5,
+    "homeTeamID": "PAR",
+    "awayTeamID": "BJK",
+    "score": {
+      "home": 91,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ASV",
+    "awayTeamID": "MIL",
+    "score": {
+      "home": 91,
+      "away": 95
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAR",
+    "awayTeamID": "FEN",
+    "score": {
+      "home": 77,
+      "away": 83
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAY",
+    "awayTeamID": "MTA",
+    "score": {
+      "home": 79,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BJK",
+    "awayTeamID": "PRS",
+    "score": {
+      "home": 76,
+      "away": 88
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "CZV",
+    "awayTeamID": "VIR",
+    "score": {
+      "home": 84,
+      "away": 104
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-24T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VAL",
+    "awayTeamID": "PAO",
+    "score": {
+      "home": 83,
+      "away": 86
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-25T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BKN",
+    "awayTeamID": "EFS",
+    "score": {
+      "home": 86,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-25T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "DUB",
+    "awayTeamID": "PAR",
+    "score": {
+      "home": 71,
+      "away": 84
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-25T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "OLY",
+    "awayTeamID": "HTA",
+    "score": {
+      "home": 104,
+      "away": 79
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 14,
+    "date": {
+      "$date": "2026-11-25T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "RMA",
+    "awayTeamID": "ZAL",
+    "score": {
+      "home": 108,
+      "away": 93
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-03T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BAY",
+    "awayTeamID": "PRS",
+    "score": {
+      "home": 77,
+      "away": 87
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-03T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BKN",
+    "awayTeamID": "MTA",
+    "score": {
+      "home": 89,
+      "away": 64
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-03T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "EFS",
+    "awayTeamID": "VAL",
+    "score": {
+      "home": 78,
+      "away": 79
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-03T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "FEN",
+    "awayTeamID": "CZV",
+    "score": {
+      "home": 95,
+      "away": 85
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-03T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "HTA",
+    "awayTeamID": "MIL",
+    "score": {
+      "home": 74,
+      "away": 83
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-03T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "RMA",
+    "awayTeamID": "BAR",
+    "score": {
+      "home": 89,
+      "away": 77
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-03T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "VIR",
+    "awayTeamID": "PAR",
+    "score": {
+      "home": 83,
+      "away": 89
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-04T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "BJK",
+    "awayTeamID": "PAO",
+    "score": {
+      "home": 72,
+      "away": 84
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-04T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "OLY",
+    "awayTeamID": "ASV",
+    "score": {
+      "home": 97,
+      "away": 81
+    }
+  },
+  {
+    "seasonID": "E2026",
+    "roundNumber": 15,
+    "date": {
+      "$date": "2026-12-04T00:00:00.000Z"
+    },
+    "phase": 4,
+    "homeTeamID": "ZAL",
+    "awayTeamID": "DUB",
+    "score": {
+      "home": 90,
+      "away": 109
+    }
+  }
+]

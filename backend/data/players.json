@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "P-VEZENKOV",
+    "firstName": "Sasha",
+    "lastName": "Vezenkov",
+    "position": "Forward",
+    "number": 14,
+    "nationality": "Bulgaria",
+    "teamID": "OLY",
+    "activeSince": 2011,
+    "titles": 1,
+    "currentSeasonStats": {
+      "ppg": 19.2,
+      "rpg": 5.8,
+      "apg": 1.0,
+      "pir": 23.2
+    },
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "P-SHORTS",
+    "firstName": "T.J.",
+    "lastName": "Shorts",
+    "position": "Guard",
+    "number": 0,
+    "nationality": "USA",
+    "teamID": "VAL",
+    "activeSince": 2019,
+    "titles": 0,
+    "currentSeasonStats": {
+      "ppg": 16.6,
+      "rpg": 1.8,
+      "apg": 6.0,
+      "pir": 20.6
+    },
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "P-VALANCIUNAS",
+    "firstName": "Jonas",
+    "lastName": "Valančiūnas",
+    "position": "Center",
+    "number": 17,
+    "nationality": "Lithuania",
+    "teamID": "ZAL",
+    "activeSince": 2008,
+    "titles": 0,
+    "currentSeasonStats": {
+      "ppg": 12.5,
+      "rpg": 9.5,
+      "apg": 1.9,
+      "pir": 21.2
+    },
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "P-BRYANT",
+    "firstName": "Elijah",
+    "lastName": "Bryant",
+    "position": "Guard",
+    "number": 3,
+    "nationality": "USA",
+    "teamID": "HTA",
+    "activeSince": 2018,
+    "titles": 1,
+    "currentSeasonStats": {
+      "ppg": 14.5,
+      "rpg": 5.4,
+      "apg": 4.0,
+      "pir": 21.6
+    },
+    "seasonIDs": ["E2026"]
+  },
+  {
+    "_id": "P-LESSORT",
+    "firstName": "Mathias",
+    "lastName": "Lessort",
+    "position": "Center",
+    "number": 26,
+    "nationality": "France",
+    "teamID": "PAO",
+    "activeSince": 2014,
+    "titles": 1,
+    "currentSeasonStats": {
+      "ppg": 11.9,
+      "rpg": 7.2,
+      "apg": 1.7,
+      "pir": 19.5
+    },
+    "seasonIDs": ["E2026"]
+  }
+]

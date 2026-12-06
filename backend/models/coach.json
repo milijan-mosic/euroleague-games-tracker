@@ -1,0 +1,12 @@
+{
+  "firstName": "",
+  "lastName": "",
+  "nationality": "",
+  "teamID": "",
+  "career": {
+    "playerStartYear": "",
+    "coachStartYear": "",
+    "playerTitles": 0,
+    "coachTitles": 0
+  }
+}

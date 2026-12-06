@@ -1,0 +1,15 @@
+{
+  "name": "",
+  "city": "",
+  "country": "",
+  "founded": 1990,
+  "titles": 0,
+  "currentSeasonStats": {
+    "wins": 1,
+    "losses": 0,
+    "pointsGiven": 100,
+    "pointsReceived": 79
+  },
+  "arenaID": "",
+  "seasonIDs": []
+}

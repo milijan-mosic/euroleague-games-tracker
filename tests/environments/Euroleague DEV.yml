@@ -1,0 +1,5 @@
+name: Euroleague DEV
+variables:
+  - name: URL
+    value: https://app.basket.ball
+    description: ""

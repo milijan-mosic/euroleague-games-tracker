@@ -1,0 +1,218 @@
+[
+  {
+    "_id": "belgrade-arena",
+    "name": "Belgrade Arena",
+    "teamID": "CZV",
+    "capacity": 18386,
+    "opened": 2004,
+    "address": {
+      "street": "Bulevar Arsenija Čarnojevića 58",
+      "city": "Belgrade",
+      "country": "Serbia"
+    }
+  },
+  {
+    "_id": "bgm-istanbul",
+    "name": "Turkcell Basketbol Gelişim Merkezi",
+    "teamID": "EFS",
+    "capacity": 10000,
+    "opened": 2024,
+    "address": {
+      "street": "10. Yıl Caddesi, Kazlıçeşme, Zeytinburnu",
+      "city": "Istanbul",
+      "country": "Turkey"
+    }
+  },
+  {
+    "_id": "palau-blaugrana",
+    "name": "Palau Blaugrana",
+    "teamID": "BAR",
+    "capacity": 7585,
+    "opened": 1971,
+    "address": {
+      "street": "Avinguda Arístides Maillol, s/n",
+      "city": "Barcelona",
+      "country": "Spain"
+    }
+  },
+  {
+    "_id": "sap-garden",
+    "name": "SAP Garden",
+    "teamID": "BAY",
+    "capacity": 11500,
+    "opened": 2024,
+    "address": {
+      "street": "Toni-Merkens-Weg 4",
+      "city": "Munich",
+      "country": "Germany"
+    }
+  },
+  {
+    "_id": "coca-cola-arena",
+    "name": "Coca-Cola Arena",
+    "teamID": "DUB",
+    "capacity": 17000,
+    "opened": 2019,
+    "address": {
+      "street": "City Walk, Al Wasl",
+      "city": "Dubai",
+      "country": "United Arab Emirates"
+    }
+  },
+  {
+    "_id": "unipol-forum",
+    "name": "Unipol Forum",
+    "teamID": "MIL",
+    "capacity": 12700,
+    "opened": 1990,
+    "address": {
+      "street": "Via Giuseppe di Vittorio 6",
+      "city": "Assago",
+      "country": "Italy"
+    }
+  },
+  {
+    "_id": "ulker-arena",
+    "name": "Ülker Sports and Event Hall",
+    "teamID": "FEN",
+    "capacity": 13000,
+    "opened": 2012,
+    "address": {
+      "street": "Barbaros Mahallesi, Ihlamur Bulvarı, Ataşehir",
+      "city": "Istanbul",
+      "country": "Turkey"
+    }
+  },
+  {
+    "_id": "arena-8888-sofia",
+    "name": "Arena 8888 Sofia",
+    "teamID": "HTA",
+    "capacity": 12373,
+    "opened": 2011,
+    "address": {
+      "street": "1 Asen Yordanov Blvd",
+      "city": "Sofia",
+      "country": "Bulgaria"
+    }
+  },
+  {
+    "_id": "buesa-arena",
+    "name": "Buesa Arena",
+    "teamID": "BKN",
+    "capacity": 15431,
+    "opened": 1991,
+    "address": {
+      "street": "Carretera de Zurbano, s/n",
+      "city": "Vitoria-Gasteiz",
+      "country": "Spain"
+    }
+  },
+  {
+    "_id": "ldlc-arena",
+    "name": "LDLC Arena",
+    "teamID": "ASV",
+    "capacity": 12523,
+    "opened": 2023,
+    "address": {
+      "street": "5 Avenue Simone Veil",
+      "city": "Décines-Charpieu",
+      "country": "France"
+    }
+  },
+  {
+    "_id": "spyros-kyprianou-arena",
+    "name": "Spyros Kyprianou Arena",
+    "teamID": "MTA",
+    "capacity": 8000,
+    "opened": 2005,
+    "address": {
+      "street": "Limassol–Troodos Road (B8), Kato Polemidia",
+      "city": "Limassol",
+      "country": "Cyprus"
+    }
+  },
+  {
+    "_id": "peace-friendship-stadium",
+    "name": "Peace and Friendship Stadium",
+    "teamID": "OLY",
+    "capacity": 12300,
+    "opened": 1985,
+    "address": {
+      "street": "Ethnarchou Makariou",
+      "city": "Piraeus",
+      "country": "Greece"
+    }
+  },
+  {
+    "_id": "telekom-center-athens",
+    "name": "Telekom Center Athens",
+    "teamID": "PAO",
+    "capacity": 18300,
+    "opened": 1995,
+    "address": {
+      "street": "Kifisias 37, Marousi",
+      "city": "Athens",
+      "country": "Greece"
+    }
+  },
+  {
+    "_id": "adidas-arena",
+    "name": "Adidas Arena",
+    "teamID": "PRS",
+    "capacity": 8000,
+    "opened": 2024,
+    "address": {
+      "street": "56 Boulevard Ney",
+      "city": "Paris",
+      "country": "France"
+    }
+  },
+  {
+    "_id": "movistar-arena",
+    "name": "Movistar Arena",
+    "teamID": "RMA",
+    "capacity": 15000,
+    "opened": 2005,
+    "address": {
+      "street": "Avenida de Felipe II, s/n",
+      "city": "Madrid",
+      "country": "Spain"
+    }
+  },
+  {
+    "_id": "roig-arena",
+    "name": "Roig Arena",
+    "teamID": "VAL",
+    "capacity": 15600,
+    "opened": 2025,
+    "address": {
+      "street": "Calle Bomber Ramón Duart, 12",
+      "city": "Valencia",
+      "country": "Spain"
+    }
+  },
+  {
+    "_id": "unipol-hall",
+    "name": "Unipol Hall",
+    "teamID": "VIR",
+    "capacity": 12000,
+    "opened": 2026,
+    "address": {
+      "street": "Viale della Fiera (BolognaFiere)",
+      "city": "Bologna",
+      "country": "Italy"
+    }
+  },
+  {
+    "_id": "zalgirio-arena",
+    "name": "Žalgirio Arena",
+    "teamID": "ZAL",
+    "capacity": 15415,
+    "opened": 2011,
+    "address": {
+      "street": "Karaliaus Mindaugo pr. 50",
+      "city": "Kaunas",
+      "country": "Lithuania"
+    }
+  }
+]

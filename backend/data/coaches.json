@@ -1,0 +1,262 @@
+[
+  {
+    "_id": "C-EFS",
+    "firstName": "Pablo",
+    "lastName": "Laso",
+    "nationality": "Spain",
+    "teamID": "EFS",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2004,
+      "playerTitles": 0,
+      "coachTitles": 2
+    }
+  },
+  {
+    "_id": "C-BAR",
+    "firstName": "Aleksandar",
+    "lastName": "Sekulić",
+    "nationality": "Slovenia",
+    "teamID": "BAR",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2006,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-BAY",
+    "firstName": "Anton",
+    "lastName": "Gavel",
+    "nationality": "Germany",
+    "teamID": "BAY",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2022,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-BJK",
+    "firstName": "Dušan",
+    "lastName": "Alimpijević",
+    "nationality": "Serbia",
+    "teamID": "BJK",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2013,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-CZV",
+    "firstName": "Ibon",
+    "lastName": "Navarro",
+    "nationality": "Spain",
+    "teamID": "CZV",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2014,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-DUB",
+    "firstName": "Xavi",
+    "lastName": "Pascual",
+    "nationality": "Spain",
+    "teamID": "DUB",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2008,
+      "playerTitles": 0,
+      "coachTitles": 1
+    }
+  },
+  {
+    "_id": "C-MIL",
+    "firstName": "Luca",
+    "lastName": "Banchi",
+    "nationality": "Italy",
+    "teamID": "MIL",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 1999,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-FEN",
+    "firstName": "Šarūnas",
+    "lastName": "Jasikevičius",
+    "nationality": "Lithuania",
+    "teamID": "FEN",
+    "career": {
+      "playerStartYear": 1998,
+      "coachStartYear": 2016,
+      "playerTitles": 4,
+      "coachTitles": 1
+    }
+  },
+  {
+    "_id": "C-HTA",
+    "firstName": "Dimitris",
+    "lastName": "Itoudis",
+    "nationality": "Greece",
+    "teamID": "HTA",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2014,
+      "playerTitles": 0,
+      "coachTitles": 2
+    }
+  },
+  {
+    "_id": "C-BKN",
+    "firstName": "Velimir",
+    "lastName": "Perasović",
+    "nationality": "Croatia",
+    "teamID": "BKN",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2004,
+      "playerTitles": 3,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-ASV",
+    "firstName": "Tony",
+    "lastName": "Parker",
+    "nationality": "France",
+    "teamID": "ASV",
+    "career": {
+      "playerStartYear": 1999,
+      "coachStartYear": 2026,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-MTA",
+    "firstName": "Oded",
+    "lastName": "Kattash",
+    "nationality": "Israel",
+    "teamID": "MTA",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2004,
+      "playerTitles": 1,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-OLY",
+    "firstName": "Georgios",
+    "lastName": "Bartzokas",
+    "nationality": "Greece",
+    "teamID": "OLY",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2006,
+      "playerTitles": 0,
+      "coachTitles": 2
+    }
+  },
+  {
+    "_id": "C-PAO",
+    "firstName": "Željko",
+    "lastName": "Obradović",
+    "nationality": "Serbia",
+    "teamID": "PAO",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 1991,
+      "playerTitles": 0,
+      "coachTitles": 9
+    }
+  },
+  {
+    "_id": "C-PRS",
+    "firstName": "Max",
+    "lastName": "Lefèvre",
+    "nationality": "France",
+    "teamID": "PRS",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2026,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-PAR",
+    "firstName": "Joan",
+    "lastName": "Peñarroya",
+    "nationality": "Spain",
+    "teamID": "PAR",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2014,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-RMA",
+    "firstName": "Pedro",
+    "lastName": "Martínez",
+    "nationality": "Spain",
+    "teamID": "RMA",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 1990,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-VAL",
+    "firstName": "Xavi",
+    "lastName": "Albert",
+    "nationality": "Spain",
+    "teamID": "VAL",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2024,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-VIR",
+    "firstName": "Álex",
+    "lastName": "Mumbrú",
+    "nationality": "Spain",
+    "teamID": "VIR",
+    "career": {
+      "playerStartYear": null,
+      "coachStartYear": 2019,
+      "playerTitles": 0,
+      "coachTitles": 0
+    }
+  },
+  {
+    "_id": "C-ZAL",
+    "firstName": "Tomas",
+    "lastName": "Masiulis",
+    "nationality": "Lithuania",
+    "teamID": "ZAL",
+    "career": {
+      "playerStartYear": 1994,
+      "coachStartYear": 2025,
+      "playerTitles": 1,
+      "coachTitles": 0
+    }
+  }
+]
