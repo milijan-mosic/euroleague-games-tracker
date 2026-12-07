@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: "{{URL}}/api/games/search?seasonID=E2026&homeTeamID=PAR&sortOrder=desc"
+  url: "{{URL}}/api/games/search?seasonID=E2026&homeTeamID=PAR&sort=phase&sortOrder=desc"
   params:
     - name: seasonID
       value: E2026
@@ -48,7 +48,6 @@ http:
     - name: sort
       value: phase
       type: query
-      disabled: true
     - name: sortOrder
       value: desc
       type: query

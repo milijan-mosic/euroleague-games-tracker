@@ -5,7 +5,7 @@ info:
 
 http:
   method: DELETE
-  url: "{{URL}}/api/games/6b16dd5fa47f64baa27f76a8"
+  url: "{{URL}}/api/games/6b16de100608fef76be61b38"
   auth: inherit
 
 settings:

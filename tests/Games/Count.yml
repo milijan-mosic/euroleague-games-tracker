@@ -1,0 +1,20 @@
+info:
+  name: Count
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: "{{URL}}/api/games/count?seasonID=E2026"
+  params:
+    - name: seasonID
+      value: E2026
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

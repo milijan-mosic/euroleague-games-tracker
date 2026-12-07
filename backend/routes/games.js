@@ -34,6 +34,15 @@ router.get("/", async (req, res) => {
   res.json(docs);
 });
 
+// COUNT ALL GAMES
+router.get("/count", async (req, res) => {
+  const docsNumber = await games.countDocuments({
+    seasonID: { $eq: String(req.query.seasonID) || "" },
+  });
+
+  res.json({ gamesNumber: docsNumber });
+});
+
 // SEARCH
 router.get("/search", async (req, res) => {
   const filter = {};
