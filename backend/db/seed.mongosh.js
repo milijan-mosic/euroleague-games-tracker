@@ -2,7 +2,7 @@
 // Run it from the folder that contains data/:  mongosh --file seed-short.mongosh.js
 const fs = require("fs");
 const load = (name) =>
-  EJSON.parse(fs.readFileSync(`../data/${name}.json`, "utf8")); // EJSON turns {"$date": ...} into real dates
+  EJSON.parse(fs.readFileSync(`../data/${name}.json`, "utf8")); // FIXME
 
 db = db.getSiblingDB("euroleague");
 db.dropDatabase();

@@ -1,5 +1,7 @@
 import express from "express";
 import { client } from "./db/client.js";
+import { db } from "./db/client.js";
+import { seed } from "./db/seed-node.js";
 import gamesRouter from "./routes/games.js";
 
 const app = express();
@@ -8,10 +10,12 @@ const PREFIX = "/api";
 
 app.use(express.json());
 
+await seed(db);
+
 app.get(PREFIX + "/", (req, res) => {
   res.send({ message: "Hello World!" });
 });
-app.use("/api/games", gamesRouter);
+app.use(PREFIX + "/games", gamesRouter);
 
 app.use((req, res) => res.status(404).json({ error: "Not found" }));
 
@@ -24,8 +28,11 @@ const server = app.listen(port, () =>
   console.log(`API on http://localhost:${port}`),
 );
 
-process.on("SIGINT", async () => {
+const shutdown = async () => {
   server.close();
   await client.close();
   process.exit(0);
-});
+};
+
+process.on("SIGINT", shutdown);
+process.on("SIGTERM", shutdown);

@@ -1,7 +1,5 @@
-// Seeds the same data from ./data/*.json using the Node driver.
-// Run: node --env-file=.env seed-node.js   (needs MONGO_URI and DB_NAME in .env)
 import { readFile } from "node:fs/promises";
-import { MongoClient, BSON } from "mongodb";
+import { BSON } from "mongodb";
 
 const COLLECTIONS = [
   "leagues",
@@ -13,19 +11,19 @@ const COLLECTIONS = [
   "games",
 ];
 
-const client = new MongoClient(process.env.MONGO_URI);
-await client.connect();
-const db = client.db(process.env.DB_NAME ?? "euroleague");
+if (!process.env.DB_NAME) throw new Error("DB_NAME is not set");
 
-await db.dropDatabase();
-for (const name of COLLECTIONS) {
-  const text = await readFile(
-    new URL(`./data/${name}.json`, import.meta.url),
-    "utf8",
-  );
-  const docs = BSON.EJSON.parse(text); // turns {"$date": ...} into real Dates
-  await db.collection(name).insertMany(docs);
-  console.log(`${name}: ${docs.length}`);
+export async function seed(db) {
+  await db.dropDatabase();
+  const counts = {};
+  for (const name of COLLECTIONS) {
+    const text = await readFile(
+      new URL(`../data/${name}.json`, import.meta.url),
+      "utf8",
+    );
+    const docs = BSON.EJSON.parse(text);
+    await db.collection(name).insertMany(docs);
+    counts[name] = docs.length;
+  }
+  return counts;
 }
-
-await client.close();
