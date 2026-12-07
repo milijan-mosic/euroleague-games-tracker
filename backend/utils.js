@@ -8,3 +8,7 @@ export const getEnvVar = (varName) => {
     return process.env[varName];
   }
 };
+
+export const setSortOrder = (order) => {
+  return order === "asc" ? -1 : 1;
+};

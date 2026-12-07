@@ -1,0 +1,60 @@
+info:
+  name: Search
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: "{{URL}}/api/games/search?seasonID=E2026&roundFrom=6&roundTo=12&homeTeamID=PAR&sortOrder=desc"
+  params:
+    - name: seasonID
+      value: E2026
+      type: query
+    - name: round
+      value: "12"
+      type: query
+      disabled: true
+    - name: roundFrom
+      value: "6"
+      type: query
+    - name: roundTo
+      value: "12"
+      type: query
+    - name: phase
+      value: "3"
+      type: query
+      disabled: true
+    - name: homeTeamID
+      value: PAR
+      type: query
+    - name: awayTeamID
+      value: PAO
+      type: query
+      disabled: true
+    - name: homeTeamScore
+      value: "90"
+      type: query
+      disabled: true
+    - name: awayTeamScore
+      value: "80"
+      type: query
+      disabled: true
+    - name: limit
+      value: "3"
+      type: query
+      disabled: true
+    - name: sort
+      value: phase
+      type: query
+      disabled: true
+    - name: sortOrder
+      value: desc
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

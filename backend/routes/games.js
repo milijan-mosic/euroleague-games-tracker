@@ -1,53 +1,109 @@
 import { Router } from "express";
-import { ObjectId } from "mongodb";
 import { db } from "../db/client.js";
+import { toId, setSortOrder } from "../utils.js";
 
 const router = Router();
-const players = db.collection("players");
+const games = db.collection("games");
 
-const toId = (id) => (ObjectId.isValid(id) ? new ObjectId(id) : null);
-const SORTS = { name: { lastName: 1 }, ppg: { "stats.ppg": -1 } };
+const SORTS = {
+  round: -1,
+  date: -1,
+  phase: -1,
+  homeTeamID: 1,
+  awayTeamID: 1,
+};
 const EDITABLE = ["firstName", "lastName", "position"];
 
-// GET /api/players?position=Guard&minPpg=15&sort=ppg&limit=10
-router.get("/", async (req, res) => {
-  const filter = {};
-  if (req.query.position) filter.position = String(req.query.position);
-  if (req.query.minPpg)
-    filter["stats.ppg"] = { $gte: Number(req.query.minPpg) };
+router.get("/debug", async (req, res) => {
+  res.json({
+    db: games.dbName,
+    collection: games.collectionName,
+    count: await games.countDocuments(),
+  });
+});
 
-  const docs = await players
-    .find(filter)
-    .sort(
-      Object.hasOwn(SORTS, req.query.sort) ? SORTS[req.query.sort] : SORTS.name,
-    )
-    .limit(Math.min(Number(req.query.limit) || 20, 100))
+// PUBLIC GAMES FOR ANDROID APP
+router.get("/", async (req, res) => {
+  const docs = await games
+    .find({ seasonID: { $eq: String(req.query.seasonID) || "" } })
+    .sort({ date: -1, _id: -1 })
+    .limit(10)
     .toArray();
 
   res.json(docs);
 });
 
-// GET /api/players/:id
+router.get("/search", async (req, res) => {
+  const filter = {};
+  const query = req.query;
+
+  const seasonID = query.seasonID || "";
+  if (seasonID) filter.seasonID = { $eq: String(seasonID) };
+
+  const round = query.round || 0;
+  if (round) filter.round = { $eq: Number(round) };
+  else {
+    const roundFrom = query.roundFrom || 0;
+    const roundTo = query.roundTo || 0;
+
+    if (roundFrom) filter.round = { $gte: Number(roundFrom) };
+    if (roundTo) filter.round = { $lte: Number(roundTo) };
+
+    if (roundFrom && roundTo)
+      filter.round = { $gte: Number(roundFrom), $lte: Number(roundTo) };
+  }
+
+  const phase = query.phase || 0;
+  if (phase) filter.phase = { $eq: Number(phase) };
+
+  const homeTeamID = query.homeTeamID || "";
+  if (homeTeamID) filter.homeTeamID = { $eq: String(homeTeamID) };
+  else {
+    const awayTeamID = query.awayTeamID || "";
+    if (awayTeamID) filter.awayTeamID = { $eq: String(awayTeamID) };
+  }
+
+  const homeTeamScore = query.homeTeamScore || 0;
+  if (homeTeamScore) filter["score.home"] = { $gte: Number(homeTeamScore) };
+  else {
+    const awayTeamScore = query.awayTeamScore || 0;
+    if (awayTeamScore) filter["score.away"] = { $gte: Number(awayTeamScore) };
+  }
+
+  const sortField = Object.hasOwn(SORTS, query.sort) ? query.sort : "round";
+  const sortOrder = setSortOrder(String(query.sortOrder) || "asc");
+  const limit = Number(query.limit) || 256;
+
+  const docs = await games
+    .find(filter)
+    .sort({ [sortField]: sortOrder, _id: -1 })
+    .limit(limit)
+    .toArray();
+
+  res.json(docs);
+});
+
+// GET /api/games/:id
 router.get("/:id", async (req, res) => {
   const _id = toId(req.params.id);
   if (!_id) return res.status(400).json({ error: "Invalid id" });
 
-  const doc = await players.findOne({ _id });
+  const doc = await games.findOne({ _id });
   if (!doc) return res.status(404).json({ error: "Not found" });
   res.json(doc);
 });
 
-// POST /api/players
+// POST /api/games
 router.post("/", async (req, res) => {
   const { firstName, lastName, position, stats } = req.body ?? {};
   if (!lastName) return res.status(400).json({ error: "lastName is required" });
 
   const doc = { firstName, lastName, position, stats, createdAt: new Date() };
-  const { insertedId } = await players.insertOne(doc);
+  const { insertedId } = await games.insertOne(doc);
   res.status(201).json({ ...doc, _id: insertedId });
 });
 
-// PATCH /api/players/:id
+// PATCH /api/games/:id
 router.patch("/:id", async (req, res) => {
   const _id = toId(req.params.id);
   if (!_id) return res.status(400).json({ error: "Invalid id" });
@@ -60,18 +116,18 @@ router.patch("/:id", async (req, res) => {
     return res.status(400).json({ error: "Nothing to update" });
   }
 
-  const result = await players.updateOne({ _id }, { $set: changes });
+  const result = await games.updateOne({ _id }, { $set: changes });
   if (result.matchedCount === 0)
     return res.status(404).json({ error: "Not found" });
   res.json({ modified: result.modifiedCount });
 });
 
-// DELETE /api/players/:id
+// DELETE /api/games/:id
 router.delete("/:id", async (req, res) => {
   const _id = toId(req.params.id);
   if (!_id) return res.status(400).json({ error: "Invalid id" });
 
-  const result = await players.deleteOne({ _id });
+  const result = await games.deleteOne({ _id });
   if (result.deletedCount === 0)
     return res.status(404).json({ error: "Not found" });
   res.status(204).end();
