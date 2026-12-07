@@ -14,7 +14,6 @@ const SORTS = {
 };
 const EDITABLE = ["phase", "score.home", "score.away"];
 
-// DEBUG
 router.get("/debug", async (req, res) => {
   res.json({
     db: games.dbName,
@@ -37,7 +36,6 @@ router.get("/", async (req, res) => {
   res.json(docs);
 });
 
-// COUNT ALL GAMES
 router.get("/count", async (req, res) => {
   const season = await db.collection("seasons").findOne({ isCurrent: true });
   if (!season) return res.status(404).json({ error: "No current season" });
@@ -47,7 +45,6 @@ router.get("/count", async (req, res) => {
   res.json({ gamesNumber: docsNumber });
 });
 
-// SEARCH
 router.get("/search", async (req, res) => {
   const filter = {};
   const query = req.query;
@@ -98,7 +95,6 @@ router.get("/search", async (req, res) => {
   res.json(docs);
 });
 
-// GET /api/games/:id
 router.get("/:id", async (req, res) => {
   const _id = toId(req.params.id);
   if (!_id) return res.status(400).json({ error: "Invalid ID" });
@@ -109,7 +105,6 @@ router.get("/:id", async (req, res) => {
   res.json(doc);
 });
 
-// POST /api/games
 router.post("/", async (req, res) => {
   const { seasonID, round, date, phase, homeTeamID, awayTeamID } =
     req.body ?? {};
@@ -140,7 +135,6 @@ router.post("/", async (req, res) => {
   res.status(201).json({ ...doc, _id: insertedId });
 });
 
-// PATCH /api/games/:id
 router.patch("/:id", async (req, res) => {
   const _id = toId(req.params.id);
   if (!_id) return res.status(400).json({ error: "Invalid ID" });
@@ -159,7 +153,6 @@ router.patch("/:id", async (req, res) => {
   res.json({ modified: result.modifiedCount });
 });
 
-// DELETE /api/games/:id
 router.delete("/:id", async (req, res) => {
   const _id = toId(req.params.id);
   if (!_id) return res.status(400).json({ error: "Invalid ID" });
