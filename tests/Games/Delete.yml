@@ -1,11 +1,11 @@
 info:
-  name: Seed
+  name: Delete
   type: http
-  seq: 4
+  seq: 7
 
 http:
-  method: GET
-  url: "{{URL}}/api/seed"
+  method: DELETE
+  url: "{{URL}}/api/games/6b16dd5fa47f64baa27f76a8"
   auth: inherit
 
 settings:

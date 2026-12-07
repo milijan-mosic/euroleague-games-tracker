@@ -1,0 +1,24 @@
+info:
+  name: Update
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: "{{URL}}/api/games/6b16de100608fef76be61b38"
+  body:
+    type: json
+    data: |-
+      {
+        "phase": 1,
+        "stats.home": 3,
+        "stats.away": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

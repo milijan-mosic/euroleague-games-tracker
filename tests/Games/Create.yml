@@ -1,0 +1,27 @@
+info:
+  name: Create
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{URL}}/api/games"
+  body:
+    type: json
+    data: |-
+      {
+        "seasonID": "E2026",
+        "round": 100,
+        "date": "2026-12-07T00:00:00.000Z",
+        "phase": 1,
+        "homeTeamID": "BAR",
+        "awayTeamID": "PAR"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
