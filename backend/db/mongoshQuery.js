@@ -3,7 +3,7 @@
 import { ObjectId } from "mongodb";
 import { getEnvVar } from "../utils.js";
 
-getEnvVar("LOG_QUERIES");
+const logQueries = getEnvVar("LOG_QUERIES");
 
 const IDENT = /^[A-Za-z_$][A-Za-z0-9_$]*$/;
 
@@ -37,7 +37,7 @@ export function findToShell(
 
 // Runs the query with the Node driver and logs the mongosh version.
 export async function runFind(db, collection, spec) {
-  console.log(findToShell(collection, spec));
+  if (logQueries) console.log(findToShell(collection, spec));
   let cursor = db
     .collection(collection)
     .find(
@@ -51,11 +51,13 @@ export async function runFind(db, collection, spec) {
 }
 
 export async function runCount(db, collection, filter = {}) {
-  console.log(`db.${collection}.countDocuments(${toShell(filter)})`);
+  if (logQueries)
+    console.log(`db.${collection}.countDocuments(${toShell(filter)})`);
   return db.collection(collection).countDocuments(filter);
 }
 
 export async function runAggregate(db, collection, pipeline) {
-  console.log(`db.${collection}.aggregate(${toShell(pipeline)})`);
+  if (logQueries)
+    console.log(`db.${collection}.aggregate(${toShell(pipeline)})`);
   return db.collection(collection).aggregate(pipeline).toArray();
 }
