@@ -1,16 +1,15 @@
 import { Router } from "express";
 import { db } from "../db/client.js";
-import { toId, setSortOrder } from "../utils.js";
+import { setSortOrder } from "../utils.js";
 
 const router = Router();
 const arenas = db.collection("arenas");
 
 const SORTS = {
-  round: -1,
-  date: -1,
-  phase: -1,
-  homeTeamID: 1,
-  awayTeamID: 1,
+  capacity: -1,
+  opened: -1,
+  country: -1,
+  city: 1,
 };
 
 // GET /api/admin/team?country=&city=&titles (SEARCH)
