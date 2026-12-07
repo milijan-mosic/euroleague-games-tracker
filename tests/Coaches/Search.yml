@@ -1,0 +1,49 @@
+info:
+  name: Search
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{URL}}/api/coaches/search?nationality=Spain&coachStartYearFrom=2000&sort=career.coachStartYear&sortOrder=desc"
+  params:
+    - name: teamID
+      value: PAO
+      type: query
+      disabled: true
+    - name: nationality
+      value: Spain
+      type: query
+    - name: coachStartYear
+      value: "2014"
+      type: query
+      disabled: true
+    - name: coachStartYearFrom
+      value: "2000"
+      type: query
+    - name: coachStartYearTo
+      value: "2010"
+      type: query
+      disabled: true
+    - name: minCoachTitles
+      value: "1"
+      type: query
+      disabled: true
+    - name: limit
+      value: "3"
+      type: query
+      disabled: true
+    - name: sort
+      value: career.coachStartYear
+      type: query
+    - name: sortOrder
+      value: desc
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
