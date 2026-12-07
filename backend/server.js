@@ -6,14 +6,16 @@ import { getEnvVar } from "./utils.js";
 import gamesRouter from "./routes/games.js";
 
 const app = express();
+app.use(express.json());
+
 const port = getEnvVar("PORT");
 const PREFIX = "/api";
 
-app.use(express.json());
-await seed(db);
-
 app.get(PREFIX + "/", (req, res) => {
   res.send({ message: "Hello World!" });
+});
+app.get(PREFIX + "/seed", (req, res) => {
+  seed(db);
 });
 app.use(PREFIX + "/games", gamesRouter);
 
