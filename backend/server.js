@@ -14,9 +14,7 @@ const PREFIX = "/api";
 app.get(PREFIX + "/", (req, res) => {
   res.send({ message: "Hello World!" });
 });
-app.post(PREFIX + "/seed", (req, res) => {
-  seed(db);
-});
+app.post(PREFIX + "/seed", async (req, res) => res.json(await seed(db)));
 app.use(PREFIX + "/games", gamesRouter);
 
 app.use((req, res) => res.status(404).json({ error: "Not found" }));

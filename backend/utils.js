@@ -9,6 +9,4 @@ export const getEnvVar = (varName) => {
   }
 };
 
-export const setSortOrder = (order) => {
-  return order === "asc" ? -1 : 1;
-};
+export const setSortOrder = (order) => (order === "desc" ? -1 : 1);

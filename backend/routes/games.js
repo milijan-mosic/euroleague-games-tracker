@@ -25,8 +25,9 @@ router.get("/debug", async (req, res) => {
 
 // PUBLIC GAMES FOR ANDROID APP
 router.get("/", async (req, res) => {
+  const season = await db.collection("seasons").findOne({ isCurrent: true });
   const docs = await games
-    .find({ seasonID: { $eq: String(req.query.seasonID) || "" } })
+    .find({ seasonID: season._id })
     .sort({ date: -1, _id: -1 })
     .limit(10)
     .toArray();
