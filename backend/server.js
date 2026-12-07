@@ -14,7 +14,7 @@ const PREFIX = "/api";
 app.get(PREFIX + "/", (req, res) => {
   res.send({ message: "Hello World!" });
 });
-app.get(PREFIX + "/seed", (req, res) => {
+app.post(PREFIX + "/seed", (req, res) => {
   seed(db);
 });
 app.use(PREFIX + "/games", gamesRouter);

@@ -12,8 +12,9 @@ const SORTS = {
   homeTeamID: 1,
   awayTeamID: 1,
 };
-const EDITABLE = ["firstName", "lastName", "position"];
+const EDITABLE = ["phase", "stats.home", "stats.away"];
 
+// DEBUG
 router.get("/debug", async (req, res) => {
   res.json({
     db: games.dbName,
@@ -33,6 +34,7 @@ router.get("/", async (req, res) => {
   res.json(docs);
 });
 
+// SEARCH
 router.get("/search", async (req, res) => {
   const filter = {};
   const query = req.query;
@@ -86,19 +88,37 @@ router.get("/search", async (req, res) => {
 // GET /api/games/:id
 router.get("/:id", async (req, res) => {
   const _id = toId(req.params.id);
-  if (!_id) return res.status(400).json({ error: "Invalid id" });
+  if (!_id) return res.status(400).json({ error: "Invalid ID" });
 
   const doc = await games.findOne({ _id });
   if (!doc) return res.status(404).json({ error: "Not found" });
+
   res.json(doc);
 });
 
 // POST /api/games
 router.post("/", async (req, res) => {
-  const { firstName, lastName, position, stats } = req.body ?? {};
-  if (!lastName) return res.status(400).json({ error: "lastName is required" });
+  const { seasonID, round, date, phase, homeTeamID, awayTeamID } =
+    req.body ?? {};
 
-  const doc = { firstName, lastName, position, stats, createdAt: new Date() };
+  if (!seasonID) return res.status(400).json({ error: "seasonID is required" });
+  if (!round) return res.status(400).json({ error: "round is required" });
+  if (!date) return res.status(400).json({ error: "date is required" });
+  if (!phase) return res.status(400).json({ error: "phase is required" });
+  if (!homeTeamID)
+    return res.status(400).json({ error: "homeTeamID is required" });
+  if (!awayTeamID)
+    return res.status(400).json({ error: "awayTeamID is required" });
+
+  const doc = {
+    seasonID,
+    round,
+    date,
+    phase,
+    homeTeamID,
+    awayTeamID,
+    stats: { home: 0, away: 0 },
+  };
   const { insertedId } = await games.insertOne(doc);
   res.status(201).json({ ...doc, _id: insertedId });
 });
@@ -106,7 +126,7 @@ router.post("/", async (req, res) => {
 // PATCH /api/games/:id
 router.patch("/:id", async (req, res) => {
   const _id = toId(req.params.id);
-  if (!_id) return res.status(400).json({ error: "Invalid id" });
+  if (!_id) return res.status(400).json({ error: "Invalid ID" });
 
   const changes = {};
   for (const key of EDITABLE) {
@@ -125,7 +145,7 @@ router.patch("/:id", async (req, res) => {
 // DELETE /api/games/:id
 router.delete("/:id", async (req, res) => {
   const _id = toId(req.params.id);
-  if (!_id) return res.status(400).json({ error: "Invalid id" });
+  if (!_id) return res.status(400).json({ error: "Invalid ID" });
 
   const result = await games.deleteOne({ _id });
   if (result.deletedCount === 0)
