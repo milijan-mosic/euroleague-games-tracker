@@ -12,7 +12,7 @@ const SORTS = {
   homeTeamID: 1,
   awayTeamID: 1,
 };
-const EDITABLE = ["phase", "stats.home", "stats.away"];
+const EDITABLE = ["phase", "score.home", "score.away"];
 
 // DEBUG
 router.get("/debug", async (req, res) => {
@@ -37,9 +37,8 @@ router.get("/", async (req, res) => {
 
 // COUNT ALL GAMES
 router.get("/count", async (req, res) => {
-  const docsNumber = await games.countDocuments({
-    seasonID: { $eq: String(req.query.seasonID) || "" },
-  });
+  const season = await db.collection("seasons").findOne({ isCurrent: true });
+  const docsNumber = await games.countDocuments({ seasonID: season._id });
 
   res.json({ gamesNumber: docsNumber });
 });
@@ -122,13 +121,17 @@ router.post("/", async (req, res) => {
 
   const doc = {
     seasonID,
-    round,
-    date,
-    phase,
+    round: Number(round),
+    date: new Date(date),
+    phase: Number(phase),
     homeTeamID,
     awayTeamID,
-    stats: { home: 0, away: 0 },
+    score: { home: 0, away: 0 },
   };
+
+  if (Number.isNaN(doc.date.getTime()))
+    return res.status(400).json({ error: "Invalid date" });
+
   const { insertedId } = await games.insertOne(doc);
   res.status(201).json({ ...doc, _id: insertedId });
 });

@@ -11,8 +11,8 @@ http:
     data: |-
       {
         "phase": 1,
-        "stats.home": 3,
-        "stats.away": 0
+        "score.home": 3,
+        "score.away": 0
       }
   auth: inherit
 
