@@ -18,7 +18,7 @@ router.get("/search", async (req, res) => {
   const query = req.query;
 
   const seasonID = query.seasonID || "";
-  if (seasonID) filter.seasonIDs = { $exists: String(seasonID) };
+  if (seasonID) filter.seasonIDs = { $eq: String(seasonID) };
 
   const city = query.city || "";
   if (city) filter.city = { $eq: String(city) };

@@ -6,6 +6,8 @@ import { getEnvVar } from "./utils.js";
 import gamesRouter from "./routes/games.js";
 import teamsRouter from "./routes/teams.js";
 import arenasRouter from "./routes/arenas.js";
+import coachesRouter from "./routes/coaches.js";
+import playersRouter from "./routes/players.js";
 
 const app = express();
 app.use(express.json());
@@ -20,6 +22,8 @@ app.post(PREFIX + "/seed", async (req, res) => res.json(await seed(db)));
 app.use(PREFIX + "/games", gamesRouter);
 app.use(PREFIX + "/teams", teamsRouter);
 app.use(PREFIX + "/arenas", arenasRouter);
+app.use(PREFIX + "/coaches", coachesRouter);
+app.use(PREFIX + "/players", playersRouter);
 
 app.use((req, res) => res.status(404).json({ error: "Not found" }));
 
