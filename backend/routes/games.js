@@ -26,6 +26,8 @@ router.get("/debug", async (req, res) => {
 // PUBLIC GAMES FOR ANDROID APP
 router.get("/", async (req, res) => {
   const season = await db.collection("seasons").findOne({ isCurrent: true });
+  if (!season) return res.status(404).json({ error: "No current season" });
+
   const docs = await games
     .find({ seasonID: season._id })
     .sort({ date: -1, _id: -1 })
@@ -38,6 +40,8 @@ router.get("/", async (req, res) => {
 // COUNT ALL GAMES
 router.get("/count", async (req, res) => {
   const season = await db.collection("seasons").findOne({ isCurrent: true });
+  if (!season) return res.status(404).json({ error: "No current season" });
+
   const docsNumber = await games.countDocuments({ seasonID: season._id });
 
   res.json({ gamesNumber: docsNumber });
@@ -82,7 +86,7 @@ router.get("/search", async (req, res) => {
   }
 
   const sortField = Object.hasOwn(SORTS, query.sort) ? query.sort : "round";
-  const sortOrder = setSortOrder(String(query.sortOrder) || "asc");
+  const sortOrder = setSortOrder(query.sortOrder);
   const limit = Number(query.limit) || 256;
 
   const docs = await games
