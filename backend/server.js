@@ -2,14 +2,14 @@ import express from "express";
 import { client } from "./db/client.js";
 import { db } from "./db/client.js";
 import { seed } from "./db/seed-node.js";
+import { getEnvVar } from "./utils.js";
 import gamesRouter from "./routes/games.js";
 
 const app = express();
-const port = process.env.PORT ?? 3000;
+const port = getEnvVar("PORT");
 const PREFIX = "/api";
 
 app.use(express.json());
-
 await seed(db);
 
 app.get(PREFIX + "/", (req, res) => {

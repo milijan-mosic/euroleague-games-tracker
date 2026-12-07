@@ -1,6 +1,9 @@
 // One query definition, two uses: the API runs it, and the same query is printed
 // as a mongosh command you can paste into the shell for screenshots.
 import { ObjectId } from "mongodb";
+import { getEnvVar } from "../utils.js";
+
+getEnvVar("LOG_QUERIES");
 
 const IDENT = /^[A-Za-z_$][A-Za-z0-9_$]*$/;
 
@@ -34,7 +37,7 @@ export function findToShell(
 
 // Runs the query with the Node driver and logs the mongosh version.
 export async function runFind(db, collection, spec) {
-  if (process.env.LOG_QUERIES) console.log(findToShell(collection, spec));
+  console.log(findToShell(collection, spec));
   let cursor = db
     .collection(collection)
     .find(
@@ -48,13 +51,11 @@ export async function runFind(db, collection, spec) {
 }
 
 export async function runCount(db, collection, filter = {}) {
-  if (process.env.LOG_QUERIES)
-    console.log(`db.${collection}.countDocuments(${toShell(filter)})`);
+  console.log(`db.${collection}.countDocuments(${toShell(filter)})`);
   return db.collection(collection).countDocuments(filter);
 }
 
 export async function runAggregate(db, collection, pipeline) {
-  if (process.env.LOG_QUERIES)
-    console.log(`db.${collection}.aggregate(${toShell(pipeline)})`);
+  console.log(`db.${collection}.aggregate(${toShell(pipeline)})`);
   return db.collection(collection).aggregate(pipeline).toArray();
 }
