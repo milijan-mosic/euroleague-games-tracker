@@ -1,5 +1,3 @@
-// Short seed: reads data/*.json instead of holding the data inline.
-// Run it from the folder that contains data/:  mongosh --file seed-short.mongosh.js
 const fs = require("fs");
 const load = (name) =>
   EJSON.parse(fs.readFileSync(`../data/${name}.json`, "utf8")); // FIXME
