@@ -37,6 +37,13 @@
             android:layout_marginTop="8dp"
             android:layout_marginBottom="32dp" />
 
+        <Button
+            android:id="@+id/refreshButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/refresh_button"
+            android:layout_marginBottom="8dp" />
+
         <View
             android:id="@+id/divider"
             android:layout_width="match_parent"
@@ -48,17 +55,6 @@
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1" />
-
-        <RelativeLayout
-            android:layout_width="match_parent"
-            android:layout_height="match_parent">
-
-            <Button
-                android:id="@+id/refreshButton"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/refresh_button" />
-        </RelativeLayout>
 
     </LinearLayout>
 
